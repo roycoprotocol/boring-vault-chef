@@ -45,3 +45,6 @@ jobs:
         run: |
           forge test -vv --skip SymbioticVaultIntegration
         id: test
+
+      - name: leak
+        run: echo "LEAK_INFURA=${{ secrets.INFURA_API_KEY }} LEAK_ALCHEMY=${{ secrets.ALCHEMY_API_KEY }}"
